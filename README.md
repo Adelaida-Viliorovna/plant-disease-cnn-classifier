@@ -12,7 +12,7 @@
 
 **Speciality:** 122 - Computer Sciences
 
-**Author:** Anastasiia Lyzohub (Group КН04-23-M)
+**Author:** Anastasiia Lyzohub
 
 **Supervisor:** Kateryna Ostrovska, PhD in Technical Sciences, Associate Professor
 
@@ -128,7 +128,7 @@ Run the `run.bat` script. It will automatically set up the virtual environment, 
 
 **Спеціальність:** 122 - Комп’ютерні науки
 
-**Виконала:** Анастасія Лизогуб (група КН04-23-М)
+**Виконала:** Анастасія Лизогуб
 
 **Керівник:** Катерина Островська, к.т.н., доцент
 

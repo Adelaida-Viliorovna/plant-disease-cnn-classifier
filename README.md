@@ -60,9 +60,9 @@
 
 * **Downloads (Google Drive):**
 
-  * The used dataset folders (`train/`, `validation/`, `test/`) can be downloaded here: `https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU`
+  * The used dataset folders (`train/`, `validation/`, `test/`) can be downloaded here: [`https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU`](https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU)
 
-  * The pre-trained model files (`plant_disease_model.h5`, `best_model.h5`) trained on the subset above can be downloaded here: `https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU`
+  * The pre-trained model files (`plant_disease_model.h5`, `best_model.h5`) trained on the subset above can be downloaded here: [`https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU`](https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU)
 
 ## Tech Stack
 
@@ -176,9 +176,9 @@ Run the `run.bat` script. It will automatically set up the virtual environment, 
 
 * **Завантаження (Google Drive):**
 
-  * Використані датасети (`train/`, `validation/`, `test/`) можна завантажити за посиланням: `https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU`
+  * Використані датасети (`train/`, `validation/`, `test/`) можна завантажити за посиланням: [`https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU`](https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU)
 
-  * Файли вже тренованої моделі (`plant_disease_model.h5`, `best_model.h5`) на зазначеному неповному датасеті можна завантажити тут: `https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU`
+  * Файли вже тренованої моделі (`plant_disease_model.h5`, `best_model.h5`) на зазначеному неповному датасеті можна завантажити тут: [`https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU`](https://drive.google.com/drive/u/0/folders/1K1wQnqHvUIgEcQ8kXjlh-x5b5ppPkgiU)
 
 ## Стек технологій
 

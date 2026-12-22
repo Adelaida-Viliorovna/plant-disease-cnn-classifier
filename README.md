@@ -18,7 +18,7 @@
 
 **Year:** Dnipro, 2024–2025
 
-**Thesis & Presentation:** The full text of the thesis and the presentation are available here: `https://drive.google.com/drive/u/0/folders/1HIbxjHmAHGBuK5L8ng6NTC0_ciflplc4`
+**Thesis & Presentation:** The full text of the thesis and the presentation are available here: [`https://drive.google.com/drive/u/0/folders/1HIbxjHmAHGBuK5L8ng6NTC0_ciflplc4`](https://drive.google.com/drive/u/0/folders/1HIbxjHmAHGBuK5L8ng6NTC0_ciflplc4)
 
 ## Key Features
 
@@ -134,7 +134,7 @@ Run the `run.bat` script. It will automatically set up the virtual environment, 
 
 **Рік:** Дніпро, 2024–2025
 
-**Дипломна робота та презентація:** З текстом самої дипломної роботи та презентацією можна ознайомитися за посиланням: `https://drive.google.com/drive/u/0/folders/1HIbxjHmAHGBuK5L8ng6NTC0_ciflplc4`
+**Дипломна робота та презентація:** З текстом самої дипломної роботи та презентацією можна ознайомитися за посиланням: [`https://drive.google.com/drive/u/0/folders/1HIbxjHmAHGBuK5L8ng6NTC0_ciflplc4`](https://drive.google.com/drive/u/0/folders/1HIbxjHmAHGBuK5L8ng6NTC0_ciflplc4)
 
 ## Основні можливості
 
